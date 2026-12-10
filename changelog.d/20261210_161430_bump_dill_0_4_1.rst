@@ -1,0 +1,6 @@
+Bug Fixes
+^^^^^^^^^
+
+- Bumped the ``dill`` dependency from 0.3.9 to 0.4.1.  On Python 3.14+,
+  ``dill`` 0.3.9 fails to serialize functions wrapped by a decorator defined in
+  another module.  (`#2244 <https://github.com/globus/globus-compute/issues/2244>`_)
